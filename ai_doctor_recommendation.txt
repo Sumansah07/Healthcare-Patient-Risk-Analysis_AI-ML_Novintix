@@ -1,0 +1,44 @@
+
+================================================================================
+                    AI DOCTOR RECOMMENDATION REPORT
+================================================================================
+
+PATIENT PROFILE:
+  - Age: 72 years
+  - Medical Condition: Asthma
+  - Current Medication: Ibuprofen
+  - Test Result: Abnormal
+
+CLINICAL ASSESSMENT:
+WARNING: Lung function compromised. Increase controller medication. Avoid allergens. Emergency inhaler on hand at all times.
+
+AGE-RELATED CONSIDERATIONS:
+Elderly: Comprehensive geriatric assessment needed. Fall prevention important. Polypharmacy review advised.
+
+MEDICATION GUIDANCE:
+Use lowest effective dose. Monitor kidney function if long-term use.
+
+GENERAL HEALTH ADVICE:
+  - Maintain regular sleep schedule (7-8 hours)
+  - Stay hydrated (8 glasses of water daily)
+  - Balanced diet rich in fruits and vegetables
+  - Regular physical activity (30 min, 5x/week)
+  - Stress management and mental health care
+  - Avoid smoking and limit alcohol consumption
+
+FOLLOW-UP PLAN:
+  - URGENT: Schedule appointment within 3-5 days
+  - Repeat tests as advised by physician
+  - Daily symptom monitoring required
+
+WARNING - EMERGENCY SIGNS - Seek immediate medical attention if:
+  - Severe chest pain or difficulty breathing
+  - Sudden severe headache or vision changes
+  - Uncontrolled bleeding or severe pain
+  - Loss of consciousness or confusion
+  - Severe allergic reaction symptoms
+
+================================================================================
+Note: This AI-generated recommendation is for informational purposes only.
+Always consult with a qualified healthcare professional for medical decisions.
+================================================================================
